@@ -64,6 +64,21 @@
     checkoutName: document.getElementById('checkoutName'),
     checkoutPhone: document.getElementById('checkoutPhone'),
 
+    requestModalBackdrop: document.getElementById('requestModalBackdrop'),
+    closeRequestModalBtn: document.getElementById('closeRequestModalBtn'),
+    requestModalTitle: document.getElementById('requestModalTitle'),
+    requestModalSub: document.getElementById('requestModalSub'),
+    requestModalForm: document.getElementById('requestModalForm'),
+    modalFormType: document.getElementById('modalFormType'),
+    modalSubmitBtn: document.getElementById('modalSubmitBtn'),
+    reqName: document.getElementById('reqName'),
+    reqComment: document.getElementById('reqComment'),
+
+    contactsRequestForm: document.getElementById('contactsRequestForm'),
+    contactsFormType: document.getElementById('contactsFormType'),
+    contactsName: document.getElementById('contactsName'),
+    contactsSubmitBtn: document.getElementById('contactsSubmitBtn'),
+
     toastContainer: document.getElementById('toastContainer')
   };
 
@@ -829,11 +844,100 @@
       showToast(`Дякуємо, ${customerName || 'шановний клієнте'}! Демо-замовлення оформлено.`);
     });
 
+    /* Request / Consultation Modal & Inline Form */
+    function setModalRequestMode(mode) {
+      const isApp = mode === 'application';
+      els.modalFormType.value = mode;
+      els.requestModalTitle.textContent = isApp ? 'Залишити заявку' : 'Замовити консультацію';
+      els.requestModalSub.textContent = isApp
+        ? 'Опишіть ваш проєкт або потрібні позиції — ми підготуємо добірку та розрахунок вартості.'
+        : "Залиште контакти, і менеджер Santalin зв'яжеться з вами для детальної консультації.";
+      els.modalSubmitBtn.textContent = isApp ? 'Надіслати заявку' : 'Замовити консультацію';
+
+      document.querySelectorAll('[data-modal-mode]').forEach((btn) => {
+        const active = btn.dataset.modalMode === mode;
+        btn.classList.toggle('is-active', active);
+        btn.setAttribute('aria-selected', String(active));
+      });
+    }
+
+    function openRequestModal(mode = 'consultation') {
+      setModalRequestMode(mode);
+      els.requestModalBackdrop.hidden = false;
+      document.body.style.overflow = 'hidden';
+      setTimeout(() => els.reqName.focus(), 50);
+    }
+
+    function closeRequestModal() {
+      els.requestModalBackdrop.hidden = true;
+      if (els.cartBackdrop.hidden && els.productModalBackdrop.hidden) {
+        document.body.style.overflow = '';
+      }
+    }
+
+    document.addEventListener('click', (e) => {
+      const openReqBtn = e.target.closest('[data-open-request]');
+      if (openReqBtn) {
+        openRequestModal(openReqBtn.dataset.openRequest);
+        return;
+      }
+
+      const modalModeBtn = e.target.closest('[data-modal-mode]');
+      if (modalModeBtn) {
+        setModalRequestMode(modalModeBtn.dataset.modalMode);
+        return;
+      }
+
+      const inlineModeBtn = e.target.closest('[data-inline-mode]');
+      if (inlineModeBtn) {
+        const mode = inlineModeBtn.dataset.inlineMode;
+        const isApp = mode === 'application';
+        els.contactsFormType.value = mode;
+        els.contactsSubmitBtn.textContent = isApp ? 'Надіслати заявку' : 'Надіслати запит на консультацію';
+        document.querySelectorAll('[data-inline-mode]').forEach((btn) => {
+          const active = btn.dataset.inlineMode === mode;
+          btn.classList.toggle('is-active', active);
+          btn.setAttribute('aria-selected', String(active));
+        });
+      }
+    });
+
+    els.closeRequestModalBtn.addEventListener('click', closeRequestModal);
+    els.requestModalBackdrop.addEventListener('click', (e) => {
+      if (e.target === els.requestModalBackdrop) closeRequestModal();
+    });
+
+    els.requestModalForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = els.reqName.value.trim();
+      const isApp = els.modalFormType.value === 'application';
+      els.requestModalForm.reset();
+      closeRequestModal();
+      showToast(
+        isApp
+          ? `Дякуємо, ${name || 'шановний клієнте'}! Вашу заявку прийнято в роботу.`
+          : `Дякуємо, ${name || 'шановний клієнте'}! Запит на консультацію надіслано.`
+      );
+    });
+
+    els.contactsRequestForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = els.contactsName.value.trim();
+      const isApp = els.contactsFormType.value === 'application';
+      els.contactsRequestForm.reset();
+      showToast(
+        isApp
+          ? `Дякуємо, ${name || 'шановний клієнте'}! Вашу заявку прийнято.`
+          : `Дякуємо, ${name || 'шановний клієнте'}! Менеджер зв'яжеться з вами найближчим часом.`
+      );
+    });
+
     // Keyboard Escape
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') {
         els.searchResults.hidden = true;
         closeProductModal();
+        closeRequestModal();
         closeCart();
       }
     });

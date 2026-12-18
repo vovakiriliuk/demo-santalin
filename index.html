@@ -100,9 +100,9 @@
           <a href="https://www.instagram.com/santalin.cv?fqnt=YzB3czY5YTF5OHh3" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">
             Instagram
           </a>
-          <a href="https://docs.google.com/forms/d/e/1FAIpQLSdz_0KuK4thBFtN2XhNymy2rYjBQepmU8lYkwU4b3nrix2W6A/viewform?utm_source=ig&utm_medium=social&utm_content=link_in_bio" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+          <button type="button" class="btn btn-outline btn-sm" data-open-request="application">
             Залишити заявку
-          </a>
+          </button>
         </div>
       </div>
     </nav>
@@ -125,9 +125,9 @@
             </p>
             <div class="hero-buttons">
               <a href="#catalogGridWrap" class="btn btn-primary" id="scrollToCatalogBtn">Перейти до каталогу</a>
-              <a href="https://docs.google.com/forms/d/e/1FAIpQLSdz_0KuK4thBFtN2XhNymy2rYjBQepmU8lYkwU4b3nrix2W6A/viewform?utm_source=ig&utm_medium=social&utm_content=link_in_bio" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-                Замовити консультацію (Форма)
-              </a>
+              <button type="button" class="btn btn-outline" data-open-request="consultation">
+                Замовити консультацію
+              </button>
               <a href="https://maps.app.goo.gl/puHWQGpYv36BYx4NA" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
                 Побудувати маршрут (Карта)
               </a>
@@ -235,9 +235,9 @@
             </p>
             <div class="hero-buttons">
               <button type="button" class="btn btn-primary" data-tab-link="catalog">Переглянути каталог</button>
-              <a href="https://docs.google.com/forms/d/e/1FAIpQLSdz_0KuK4thBFtN2XhNymy2rYjBQepmU8lYkwU4b3nrix2W6A/viewform?utm_source=ig&utm_medium=social&utm_content=link_in_bio" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-                Заповнити анкету підбору
-              </a>
+              <button type="button" class="btn btn-outline" data-open-request="application">
+                Залишити заявку на підбір
+              </button>
             </div>
           </div>
 
@@ -356,8 +356,42 @@
               </li>
             </ul>
             <p class="contact-note">
-              Для швидкого прорахунку кошторису або консультації щодо наявності товару скористайтеся кнопкою онлайн-форми ліворуч або напишіть нам в Instagram Direct.
+              Для швидкого прорахунку кошторису або консультації заповніть форму нижче або напишіть нам в Instagram Direct.
             </p>
+          </div>
+
+          <div class="contact-card contact-form-card reveal">
+            <div class="form-mode-tabs" role="tablist" aria-label="Тип звернення">
+              <button type="button" class="form-mode-btn is-active" data-inline-mode="consultation" aria-selected="true">Замовити консультацію</button>
+              <button type="button" class="form-mode-btn" data-inline-mode="application" aria-selected="false">Залишити заявку</button>
+            </div>
+            <form class="site-form" id="contactsRequestForm">
+              <input type="hidden" id="contactsFormType" value="consultation">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contactsName">Ваше ім'я</label>
+                  <input type="text" id="contactsName" placeholder="Олександр" required>
+                </div>
+                <div class="form-group">
+                  <label for="contactsPhone">Телефон</label>
+                  <input type="tel" id="contactsPhone" placeholder="+380 (__) ___-__-__" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="contactsTopic">Що вас цікавить?</label>
+                <select id="contactsTopic">
+                  <option value="Підбір сантехніки">Підбір сантехніки</option>
+                  <option value="Комплектація ванної кімнати">Комплектація ванної кімнати</option>
+                  <option value="Наявність та терміни доставки">Наявність та терміни доставки</option>
+                  <option value="Консультація для дизайнера / проєкту">Консультація для дизайнера / проєкту</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="contactsMessage">Коментар або список позицій</label>
+                <textarea id="contactsMessage" rows="3" placeholder="Опишіть ваш запит або вкажіть зручний час для дзвінка..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-block" id="contactsSubmitBtn">Надіслати запит на консультацію</button>
+            </form>
           </div>
         </div>
       </div>
@@ -438,13 +472,52 @@
         </form>
 
         <div class="cart-alt-action">
-          <span>Або надішліть запит напряму:</span>
-          <a href="https://docs.google.com/forms/d/e/1FAIpQLSdz_0KuK4thBFtN2XhNymy2rYjBQepmU8lYkwU4b3nrix2W6A/viewform?utm_source=ig&utm_medium=social&utm_content=link_in_bio" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm btn-block">
-            Замовити через Google Форму
-          </a>
+          <span>Потрібна допомога з підбором сумісних товарів?</span>
+          <button type="button" class="btn btn-outline btn-sm btn-block" data-open-request="consultation">
+            Замовити консультацію
+          </button>
         </div>
       </div>
     </aside>
+  </div>
+
+  <!-- Request / Consultation Modal -->
+  <div class="modal-backdrop" id="requestModalBackdrop" hidden>
+    <div class="modal-dialog modal-dialog-sm" role="dialog" aria-modal="true" aria-labelledby="requestModalTitle">
+      <button type="button" class="modal-close" id="closeRequestModalBtn" aria-label="Закрити форму">&times;</button>
+      <div class="form-mode-tabs" role="tablist" aria-label="Оберіть тип форми">
+        <button type="button" class="form-mode-btn is-active" data-modal-mode="consultation" aria-selected="true">Замовити консультацію</button>
+        <button type="button" class="form-mode-btn" data-modal-mode="application" aria-selected="false">Залишити заявку</button>
+      </div>
+      <h2 id="requestModalTitle" class="request-modal-title">Замовити консультацію</h2>
+      <p id="requestModalSub" class="request-modal-sub">Залиште контакти, і менеджер Santalin зв'яжеться з вами для детальної консультації.</p>
+
+      <form class="site-form" id="requestModalForm">
+        <input type="hidden" id="modalFormType" value="consultation">
+        <div class="form-group">
+          <label for="reqName">Ваше ім'я</label>
+          <input type="text" id="reqName" placeholder="Введіть ім'я" required>
+        </div>
+        <div class="form-group">
+          <label for="reqPhone">Номер телефону</label>
+          <input type="tel" id="reqPhone" placeholder="+380 (__) ___-__-__" required>
+        </div>
+        <div class="form-group">
+          <label for="reqChannel">Зручний спосіб зв'язку</label>
+          <select id="reqChannel">
+            <option value="Телефонний дзвінок">Телефонний дзвінок</option>
+            <option value="Telegram">Telegram</option>
+            <option value="Viber">Viber</option>
+            <option value="Instagram Direct">Instagram Direct</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="reqComment">Деталі запиту</label>
+          <textarea id="reqComment" rows="3" placeholder="Наприклад: підбір змішувача та умивальника, площа ванної..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block" id="modalSubmitBtn">Замовити консультацію</button>
+      </form>
+    </div>
   </div>
 
   <!-- Toast Notification -->
