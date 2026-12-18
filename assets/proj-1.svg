@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" fill="none">
+  <defs>
+    <linearGradient id="studioBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EFECE6"/>
+      <stop offset="68%" stop-color="#E4DFD6"/>
+      <stop offset="100%" stop-color="#E6E3DC"/>
+    </linearGradient>
+    <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1A1D20" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#1A1D20" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#1A1D20" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="studioLight" cx="35%" cy="20%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    
+      <linearGradient id="projWall" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#FAF8F4"/>
+        <stop offset="100%" stop-color="#E7E1D7"/>
+      </linearGradient>
+    
+  </defs>
+  <rect width="480" height="360" fill="url(#studioBg)"/>
+  <rect width="480" height="360" fill="url(#studioLight)"/>
+  <ellipse cx="240" cy="285" rx="165" ry="26" fill="url(#floorShadow)"/>
+  
+      <rect x="44" y="34" width="392" height="272" rx="10" fill="url(#projWall)" stroke="#D4CDC2" stroke-width="2"/>
+      <!-- 3D Floor Plane -->
+      <polygon points="44,244 436,244 436,306 44,306" fill="#DDD6CA"/>
+      <!-- Glass Shower -->
+      <polygon points="82,66 205,78 205,258 82,246" fill="#D5E5EE" fill-opacity="0.6" stroke="#25282B" stroke-width="4"/>
+      <!-- Floating Oak Vanity -->
+      <polygon points="240,162 390,152 390,224 240,234" fill="#C49B6B"/>
+      <polygon points="240,152 390,142 406,150 256,160" fill="#FFFFFF"/>
+      <!-- Backlit Mirror -->
+      <circle cx="315" cy="102" r="38" fill="#FFE8A8" fill-opacity="0.7"/>
+      <circle cx="315" cy="102" r="32" fill="#DCE6EC" stroke="#FFFFFF" stroke-width="3"/>
+    
+</svg>

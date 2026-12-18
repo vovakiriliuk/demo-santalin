@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" fill="none">
+  <defs>
+    <linearGradient id="studioBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5F3EE"/>
+      <stop offset="68%" stop-color="#EAE6DE"/>
+      <stop offset="100%" stop-color="#E6E3DC"/>
+    </linearGradient>
+    <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1A1D20" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#1A1D20" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#1A1D20" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="studioLight" cx="35%" cy="20%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    
+      <linearGradient id="matteBlack" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#1A1C1E"/>
+        <stop offset="30%" stop-color="#3E4246"/>
+        <stop offset="55%" stop-color="#25282B"/>
+        <stop offset="100%" stop-color="#121416"/>
+      </linearGradient>
+      <linearGradient id="spoutGrad" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#4A4E54"/>
+        <stop offset="45%" stop-color="#24272A"/>
+        <stop offset="100%" stop-color="#141618"/>
+      </linearGradient>
+      <ellipse id="basePlate" cx="255" cy="272" rx="46" ry="12"/>
+    
+  </defs>
+  <rect width="480" height="360" fill="url(#studioBg)"/>
+  <rect width="480" height="360" fill="url(#studioLight)"/>
+  <ellipse cx="240" cy="285" rx="165" ry="26" fill="url(#floorShadow)"/>
+  
+      <!-- 3D Cylindrical Base -->
+      <ellipse cx="255" cy="274" rx="48" ry="13" fill="#181A1C"/>
+      <path d="M207 264 V274 A48 13 0 0 0 303 274 V264 Z" fill="url(#matteBlack)"/>
+      <ellipse cx="255" cy="264" rx="48" ry="13" fill="#323539" stroke="#4D5258" stroke-width="1"/>
+      <!-- 3D Body Column -->
+      <path d="M230 132 V264 A25 7 0 0 0 280 264 V132 Z" fill="url(#matteBlack)"/>
+      <ellipse cx="255" cy="132" rx="25" ry="7" fill="#3D4146"/>
+      <!-- 3D Spout -->
+      <path d="M234 146 L158 158 C146 160 142 167 142 178 V192 L166 192 V180 L234 168 Z" fill="url(#spoutGrad)"/>
+      <ellipse cx="154" cy="192" rx="12" ry="4" fill="#121315"/>
+      <ellipse cx="154" cy="192" rx="8" ry="2.5" fill="#6B7278"/>
+      <!-- 3D Lever Handle -->
+      <path d="M225 118 V130 A30 8 0 0 0 285 130 V118 Z" fill="url(#matteBlack)"/>
+      <ellipse cx="255" cy="118" rx="30" ry="8" fill="#43474D"/>
+      <path d="M266 116 L332 104 C338 103 340 110 334 112 L268 124 Z" fill="url(#spoutGrad)"/>
+      <!-- Specular Highlight -->
+      <line x1="242" y1="138" x2="242" y2="262" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="3" stroke-linecap="round"/>
+    
+</svg>

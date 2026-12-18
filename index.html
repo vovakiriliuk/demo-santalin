@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Santalin — Інтернет-магазин сантехніки та інтер'єрних рішень</title>
+  <meta name="description" content="Santalin — інтернет-магазин сучасної сантехніки, змішувачів, кераміки та меблів для ванної кімнати. Чернівці та доставка по Україні.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#catalog" class="brand" data-tab-link="catalog" aria-label="Santalin — На головну">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span class="brand-text">
+          <span class="brand-name">SANTALIN</span>
+          <span class="brand-sub">Інтернет-магазин</span>
+        </span>
+      </a>
+
+      <!-- Global Search -->
+      <div class="global-search" id="globalSearchWrap">
+        <label for="globalSearchInput" class="sr-only">Глобальний пошук по сайту</label>
+        <div class="search-field">
+          <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input
+            type="search"
+            id="globalSearchInput"
+            placeholder="Пошук товарів, проєктів, розділів..."
+            autocomplete="off"
+            aria-expanded="false"
+            aria-controls="globalSearchResults"
+          >
+          <button type="button" class="search-clear" id="searchClearBtn" aria-label="Очистити пошук" hidden>&times;</button>
+        </div>
+        <div class="search-dropdown" id="globalSearchResults" role="listbox" hidden></div>
+      </div>
+
+      <!-- Header Actions -->
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="headerFavBtn" aria-label="Обрані товари" title="Обране">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="action-label">Обране</span>
+          <span class="badge-count" id="favCountBadge">0</span>
+        </button>
+
+        <button type="button" class="cart-trigger" id="openCartBtn" aria-label="Відкрити кошик">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="action-label">Кошик</span>
+          <span class="badge-count badge-accent" id="cartCountBadge">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Main Navigation Tabs -->
+    <nav class="main-nav" aria-label="Основна навігація">
+      <div class="container nav-inner">
+        <ul class="nav-tabs" role="tablist">
+          <li role="presentation">
+            <button type="button" class="nav-tab is-active" role="tab" aria-selected="true" data-tab="catalog" id="tab-btn-catalog">
+              Каталог товарів
+            </button>
+          </li>
+          <li role="presentation">
+            <button type="button" class="nav-tab" role="tab" aria-selected="false" data-tab="projects" id="tab-btn-projects">
+              Проєкти
+            </button>
+          </li>
+          <li role="presentation">
+            <button type="button" class="nav-tab" role="tab" aria-selected="false" data-tab="about" id="tab-btn-about">
+              Про нас
+            </button>
+          </li>
+          <li role="presentation">
+            <button type="button" class="nav-tab" role="tab" aria-selected="false" data-tab="delivery" id="tab-btn-delivery">
+              Доставка і оплата
+            </button>
+          </li>
+          <li role="presentation">
+            <button type="button" class="nav-tab" role="tab" aria-selected="false" data-tab="contacts" id="tab-btn-contacts">
+              Контакти
+            </button>
+          </li>
+        </ul>
+
+        <div class="nav-quick-links">
+          <a href="https://www.instagram.com/santalin.cv?fqnt=YzB3czY5YTF5OHh3" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">
+            Instagram
+          </a>
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLSdz_0KuK4thBFtN2XhNymy2rYjBQepmU8lYkwU4b3nrix2W6A/viewform?utm_source=ig&utm_medium=social&utm_content=link_in_bio" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+            Залишити заявку
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main-content">
+
+    <!-- TAB 1: CATALOG -->
+    <section class="tab-panel is-active" id="panel-catalog" role="tabpanel" aria-labelledby="tab-btn-catalog">
+      <!-- Compact Hero -->
+      <div class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <span class="eyebrow">Шоурум у Чернівцях &bull; Доставка по Україні</span>
+            <h1>Сантехніка та інтер'єрні рішення для вашого простору</h1>
+            <p class="hero-lead">
+              Підбираємо надійні змішувачі, кераміку, душові системи та меблі для ванної кімнати.
+              Чесна консультація, офіційна гарантія та швидка комплектація під ваш проєкт.
+            </p>
+            <div class="hero-buttons">
+              <a href="#catalogGridWrap" class="btn btn-primary" id="scrollToCatalogBtn">Перейти до каталогу</a>
+              <a href="https://docs.google.com/forms/d/e/1FAIpQLSdz_0KuK4thBFtN2XhNymy2rYjBQepmU8lYkwU4b3nrix2W6A/viewform?utm_source=ig&utm_medium=social&utm_content=link_in_bio" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                Замовити консультацію (Форма)
+              </a>
+              <a href="https://maps.app.goo.gl/puHWQGpYv36BYx4NA" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+                Побудувати маршрут (Карта)
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-highlights reveal">
+            <div class="highlight-card">
+              <span class="highlight-num">12+</span>
+              <span class="highlight-text">позицій у демо-каталозі</span>
+            </div>
+            <div class="highlight-card">
+              <span class="highlight-num">до 10 р.</span>
+              <span class="highlight-text">офіційна гарантія на кераміку</span>
+            </div>
+            <div class="highlight-card">
+              <span class="highlight-num">1–3 дні</span>
+              <span class="highlight-text">відправка зі складу по Україні</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Catalog Controls & Grid -->
+      <div class="container catalog-section" id="catalogGridWrap">
+        <div class="section-head reveal">
+          <div>
+            <h2>Каталог товарів</h2>
+            <p class="section-sub">Обирайте кількість, додавайте до кошика або зберігайте в обране</p>
+          </div>
+          <div class="catalog-meta">
+            <span id="catalogCounter" class="results-count">Завантаження...</span>
+          </div>
+        </div>
+
+        <div class="catalog-toolbar reveal">
+          <div class="category-pills" id="categoryFilters" role="group" aria-label="Фільтр за категорією">
+            <!-- Rendered by JS -->
+          </div>
+
+          <div class="toolbar-right">
+            <button type="button" class="btn btn-outline btn-sm" id="filterFavToggle" aria-pressed="false">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+              </svg>
+              Тільки обране
+            </button>
+
+            <label for="sortSelect" class="sr-only">Сортування</label>
+            <select id="sortSelect" class="sort-select">
+              <option value="popular">За популярністю</option>
+              <option value="price-asc">Спочатку дешевші</option>
+              <option value="price-desc">Спочатку дорожчі</option>
+              <option value="name-asc">За назвою (А–Я)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="products-grid" id="productsGrid">
+          <!-- Product cards rendered by JS -->
+        </div>
+
+        <div class="empty-state" id="catalogEmptyState" hidden>
+          <h3>Товарів за вашим запитом не знайдено</h3>
+          <p>Спробуйте змінити категорію або скинути фільтри пошуку.</p>
+          <button type="button" class="btn btn-outline" id="resetFiltersBtn">Скинути фільтри</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: PROJECTS -->
+    <section class="tab-panel" id="panel-projects" role="tabpanel" aria-labelledby="tab-btn-projects" hidden>
+      <div class="container page-section">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Портфоліо Santalin</span>
+            <h1>Реалізовані проєкти</h1>
+            <p class="section-sub">Приклади комплектації ванних кімнат та санвузлів у житлових і комерційних об'єктах.</p>
+          </div>
+          <a href="https://www.instagram.com/santalin.cv?fqnt=YzB3czY5YTF5OHh3" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            Більше фото в Instagram
+          </a>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Projects rendered by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: ABOUT -->
+    <section class="tab-panel" id="panel-about" role="tabpanel" aria-labelledby="tab-btn-about" hidden>
+      <div class="container page-section">
+        <div class="about-layout">
+          <div class="about-intro reveal">
+            <span class="eyebrow">Про магазин</span>
+            <h1>Santalin — ваш партнер у створенні сучасної ванної кімнати</h1>
+            <p>
+              Ми працюємо з перевіреними європейськими та українськими виробниками сантехніки,
+              допомагаючи клієнтам і дизайнерам інтер'єрів підібрати обладнання без зайвих компромісів між естетикою та довговічністю.
+            </p>
+            <p>
+              У нашому шоурумі в Чернівцях ви можете наживо оцінити якість покриттів, механізмів змішувачів,
+              фактуру кераміки та отримати фахову технічну консультацію перед початком ремонту.
+            </p>
+            <div class="hero-buttons">
+              <button type="button" class="btn btn-primary" data-tab-link="catalog">Переглянути каталог</button>
+              <a href="https://docs.google.com/forms/d/e/1FAIpQLSdz_0KuK4thBFtN2XhNymy2rYjBQepmU8lYkwU4b3nrix2W6A/viewform?utm_source=ig&utm_medium=social&utm_content=link_in_bio" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                Заповнити анкету підбору
+              </a>
+            </div>
+          </div>
+
+          <div class="about-cards reveal">
+            <article class="info-card">
+              <h3>Професійна комплектація</h3>
+              <p>Підбираємо сумісні позиції (інсталяції, змішувачі, сифони та меблі), щоб уникнути помилок при монтажі.</p>
+            </article>
+            <article class="info-card">
+              <h3>Прозора вартість</h3>
+              <p>Актуальні ціни, зрозумілі терміни поставки та індивідуальні умови для комплексних замовлень.</p>
+            </article>
+            <article class="info-card">
+              <h3>Підтримка після покупки</h3>
+              <p>Надаємо офіційні гарантійні талони та допомагаємо з підбором витратних матеріалів.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: DELIVERY & PAYMENT (OTHER) -->
+    <section class="tab-panel" id="panel-delivery" role="tabpanel" aria-labelledby="tab-btn-delivery" hidden>
+      <div class="container page-section">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Сервіс та умови</span>
+            <h1>Доставка, оплата та гарантія</h1>
+            <p class="section-sub">Зручні способи отримання замовлень по Чернівцях та всій Україні.</p>
+          </div>
+        </div>
+
+        <div class="delivery-grid">
+          <article class="info-card reveal">
+            <h3>Самовивіз із шоурумів</h3>
+            <p>Забирайте замовлення безпосередньо в наших магазинах у Чернівцях після підтвердження наявності менеджером.</p>
+            <div class="hero-buttons">
+              <a href="https://maps.app.goo.gl/puHWQGpYv36BYx4NA" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                Маршрут №1 (вул. Калинівська, 13)
+              </a>
+              <a href="https://www.google.com/maps/dir/?api=1&destination=%D0%A7%D0%B5%D1%80%D0%BD%D1%96%D0%B2%D1%86%D1%96%2C+%D0%B2%D1%83%D0%BB%D0%B8%D1%86%D1%8F+%D0%93%D0%B5%D1%80%D0%BE%D1%97%D0%B2+%D0%9C%D0%B0%D0%B9%D0%B4%D0%B0%D0%BD%D1%83+118" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                Маршрут №2 (вул. Героїв Майдану, 118)
+              </a>
+            </div>
+          </article>
+
+          <article class="info-card reveal">
+            <h3>Доставка по Україні</h3>
+            <p>Відправляємо «Новою Поштою» у надійному пакуванні та дерев'яній обрешітці для крихкої кераміки і скла.</p>
+          </article>
+
+          <article class="info-card reveal">
+            <h3>Способи оплати</h3>
+            <p>Оплата за реквізитами ФОП/ТОВ, банківською карткою або післяплата при отриманні (за мінімальною передоплатою для габаритних товарів).</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 5: CONTACTS -->
+    <section class="tab-panel" id="panel-contacts" role="tabpanel" aria-labelledby="tab-btn-contacts" hidden>
+      <div class="container page-section">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Зв'язок із нами</span>
+            <h1>Контакти та офіційні ресурси</h1>
+            <p class="section-sub">Оберіть зручний спосіб зв'язку, перегляньте маршрут до магазину або підписуйтесь на наші оновлення.</p>
+          </div>
+        </div>
+
+        <div class="contacts-grid">
+          <div class="contact-card reveal">
+            <h3>Офіційні посилання та кнопки</h3>
+            <p>Швидкий доступ до всіх наших каналів зв'язку, форми замовлення та навігації:</p>
+            <div class="resource-buttons">
+              <a href="https://www.instagram.com/santalin.cv?fqnt=YzB3czY5YTF5OHh3" target="_blank" rel="noopener noreferrer" class="btn btn-primary resource-btn">
+                <span>Instagram @santalin.cv</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+
+              <a href="https://docs.google.com/forms/d/e/1FAIpQLSdz_0KuK4thBFtN2XhNymy2rYjBQepmU8lYkwU4b3nrix2W6A/viewform?utm_source=ig&utm_medium=social&utm_content=link_in_bio" target="_blank" rel="noopener noreferrer" class="btn btn-outline resource-btn">
+                <span>Онлайн-форма замовлення та консультації</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+
+              <a href="https://maps.app.goo.gl/puHWQGpYv36BYx4NA" target="_blank" rel="noopener noreferrer" class="btn btn-outline resource-btn">
+                <span>Google Maps — Маршрут №1 (вул. Калинівська, 13)</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+
+              <a href="https://www.google.com/maps/dir/?api=1&destination=%D0%A7%D0%B5%D1%80%D0%BD%D1%96%D0%B2%D1%86%D1%96%2C+%D0%B2%D1%83%D0%BB%D0%B8%D1%86%D1%8F+%D0%93%D0%B5%D1%80%D0%BE%D1%97%D0%B2+%D0%9C%D0%B0%D0%B9%D0%B4%D0%B0%D0%BD%D1%83+118" target="_blank" rel="noopener noreferrer" class="btn btn-outline resource-btn">
+                <span>Google Maps — Маршрут №2 (вул. Героїв Майдану, 118)</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-card reveal">
+            <h3>Графік роботи та локація</h3>
+            <ul class="contact-details">
+              <li>
+                <strong>Місто:</strong>
+                <span>м. Чернівці, Україна</span>
+              </li>
+              <li>
+                <strong>Пн – Пт:</strong>
+                <span>09:30 – 18:30</span>
+              </li>
+              <li>
+                <strong>Субота:</strong>
+                <span>10:00 – 16:00</span>
+              </li>
+              <li>
+                <strong>Неділя:</strong>
+                <span>Вихідний (прийом онлайн-заявок)</span>
+              </li>
+            </ul>
+            <p class="contact-note">
+              Для швидкого прорахунку кошторису або консультації щодо наявності товару скористайтеся кнопкою онлайн-форми ліворуч або напишіть нам в Instagram Direct.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand-line">
+          <span class="brand-mark" aria-hidden="true">S</span>
+          <strong>SANTALIN</strong>
+        </div>
+        <p>Демо-версія інтернет-магазину сантехніки та рішень для ванної кімнати.</p>
+      </div>
+
+      <div class="footer-links-group">
+        <h4>Розділи</h4>
+        <ul>
+          <li><button type="button" class="footer-nav-btn" data-tab-link="catalog">Каталог</button></li>
+          <li><button type="button" class="footer-nav-btn" data-tab-link="projects">Проєкти</button></li>
+          <li><button type="button" class="footer-nav-btn" data-tab-link="about">Про нас</button></li>
+          <li><button type="button" class="footer-nav-btn" data-tab-link="delivery">Доставка і оплата</button></li>
+          <li><button type="button" class="footer-nav-btn" data-tab-link="contacts">Контакти</button></li>
+        </ul>
+      </div>
+
+      <div class="footer-resources">
+        <h4>Наші ресурси</h4>
+        <div class="footer-btn-list">
+          <a href="https://www.instagram.com/santalin.cv?fqnt=YzB3czY5YTF5OHh3" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Instagram</a>
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLSdz_0KuK4thBFtN2XhNymy2rYjBQepmU8lYkwU4b3nrix2W6A/viewform?utm_source=ig&utm_medium=social&utm_content=link_in_bio" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Google Форма</a>
+          <a href="https://maps.app.goo.gl/puHWQGpYv36BYx4NA" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Маршрут №1 (вул. Калинівська, 13)</a>
+          <a href="https://www.google.com/maps/dir/?api=1&destination=%D0%A7%D0%B5%D1%80%D0%BD%D1%96%D0%B2%D1%86%D1%96%2C+%D0%B2%D1%83%D0%BB%D0%B8%D1%86%D1%8F+%D0%93%D0%B5%D1%80%D0%BE%D1%97%D0%B2+%D0%9C%D0%B0%D0%B9%D0%B4%D0%B0%D0%BD%D1%83+118" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Маршрут №2 (Героїв Майдану, 118)</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2026 Santalin. Усі права захищено.</span>
+      <a href="#top" class="back-to-top">Вгору &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Product Quick-View Modal -->
+  <div class="modal-backdrop" id="productModalBackdrop" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalProductTitle">
+      <button type="button" class="modal-close" id="closeProductModalBtn" aria-label="Закрити вікно">&times;</button>
+      <div class="modal-body" id="productModalBody">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Cart Drawer -->
+  <div class="drawer-backdrop" id="cartBackdrop" hidden>
+    <aside class="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cartDrawerTitle">
+      <div class="cart-header">
+        <h2 id="cartDrawerTitle">Кошик</h2>
+        <button type="button" class="modal-close" id="closeCartBtn" aria-label="Закрити кошик">&times;</button>
+      </div>
+
+      <div class="cart-items" id="cartItemsContainer">
+        <!-- Rendered by JS -->
+      </div>
+
+      <div class="cart-footer" id="cartFooter">
+        <div class="cart-summary-row">
+          <span>Разом до сплати:</span>
+          <strong id="cartTotalPrice">0 грн</strong>
+        </div>
+
+        <form class="checkout-form" id="checkoutForm">
+          <input type="text" id="checkoutName" placeholder="Ваше ім'я" required>
+          <input type="tel" id="checkoutPhone" placeholder="Номер телефону (+380...)" required>
+          <button type="submit" class="btn btn-primary btn-block">Оформити демо-замовлення</button>
+        </form>
+
+        <div class="cart-alt-action">
+          <span>Або надішліть запит напряму:</span>
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLSdz_0KuK4thBFtN2XhNymy2rYjBQepmU8lYkwU4b3nrix2W6A/viewform?utm_source=ig&utm_medium=social&utm_content=link_in_bio" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm btn-block">
+            Замовити через Google Форму
+          </a>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="js/data-fallback.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

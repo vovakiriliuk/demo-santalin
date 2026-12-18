@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" fill="none">
+  <defs>
+    <linearGradient id="studioBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F4F2EE"/>
+      <stop offset="68%" stop-color="#E8E4DC"/>
+      <stop offset="100%" stop-color="#E6E3DC"/>
+    </linearGradient>
+    <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1A1D20" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#1A1D20" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#1A1D20" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="studioLight" cx="35%" cy="20%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    
+      <linearGradient id="stone3d" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#6E7276"/>
+        <stop offset="38%" stop-color="#A6AAAC"/>
+        <stop offset="100%" stop-color="#5D6165"/>
+      </linearGradient>
+      <linearGradient id="steelPump" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#B0B6BC"/>
+        <stop offset="50%" stop-color="#F2F4F6"/>
+        <stop offset="100%" stop-color="#8C939A"/>
+      </linearGradient>
+    
+  </defs>
+  <rect width="480" height="360" fill="url(#studioBg)"/>
+  <rect width="480" height="360" fill="url(#studioLight)"/>
+  <ellipse cx="240" cy="285" rx="165" ry="26" fill="url(#floorShadow)"/>
+  
+      <!-- Soap Dispenser -->
+      <path d="M126 146 V246 A28 8 0 0 0 182 246 V146 Z" fill="url(#stone3d)"/>
+      <ellipse cx="154" cy="146" rx="28" ry="8" fill="#92969A"/>
+      <rect x="148" y="124" width="12" height="22" fill="url(#steelPump)"/>
+      <path d="M146 118 H182 C185 118 185 124 182 124 H146 Z" fill="url(#steelPump)"/>
+      <!-- Tumbler -->
+      <path d="M204 166 V248 A26 7 0 0 0 256 248 V166 Z" fill="url(#stone3d)"/>
+      <ellipse cx="230" cy="166" rx="26" ry="7" fill="#54585C"/>
+      <!-- Soap Dish -->
+      <path d="M276 226 V246 A42 12 0 0 0 360 246 V226 Z" fill="url(#stone3d)"/>
+      <ellipse cx="318" cy="226" rx="42" ry="12" fill="#A0A4A8"/>
+    
+</svg>

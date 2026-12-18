@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" fill="none">
+  <defs>
+    <linearGradient id="studioBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F0F2F5"/>
+      <stop offset="68%" stop-color="#E2E6EC"/>
+      <stop offset="100%" stop-color="#E6E3DC"/>
+    </linearGradient>
+    <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1A1D20" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#1A1D20" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#1A1D20" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="studioLight" cx="35%" cy="20%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    
+      <radialGradient id="ledHalo" cx="50%" cy="50%" r="50%">
+        <stop offset="68%" stop-color="#FFE6A3" stop-opacity="0.95"/>
+        <stop offset="86%" stop-color="#FFD97D" stop-opacity="0.45"/>
+        <stop offset="100%" stop-color="#FFD97D" stop-opacity="0"/>
+      </radialGradient>
+      <linearGradient id="mirrorGlass" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#EEF4F8"/>
+        <stop offset="50%" stop-color="#D4E0E8"/>
+        <stop offset="100%" stop-color="#B9C8D4"/>
+      </linearGradient>
+    
+  </defs>
+  <rect width="480" height="360" fill="url(#studioBg)"/>
+  <rect width="480" height="360" fill="url(#studioLight)"/>
+  <ellipse cx="240" cy="285" rx="165" ry="26" fill="url(#floorShadow)"/>
+  
+      <!-- 3D Backlit Halo -->
+      <circle cx="240" cy="175" r="126" fill="url(#ledHalo)"/>
+      <!-- Extruded Rim -->
+      <circle cx="244" cy="178" r="96" fill="#B6BEC7"/>
+      <!-- Mirror Face -->
+      <circle cx="240" cy="175" r="96" fill="url(#mirrorGlass)" stroke="#FFFFFF" stroke-width="4"/>
+      <!-- Specular Streaks -->
+      <path d="M185 130 L255 200 M205 116 L275 186" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-opacity="0.5"/>
+      <!-- Touch Sensor -->
+      <circle cx="240" cy="244" r="7" fill="#FFFFFF" fill-opacity="0.85" stroke="#9AA5B1" stroke-width="1.5"/>
+    
+</svg>

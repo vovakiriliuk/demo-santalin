@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" fill="none">
+  <defs>
+    <linearGradient id="studioBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F2F3F5"/>
+      <stop offset="68%" stop-color="#E5E7EB"/>
+      <stop offset="100%" stop-color="#E6E3DC"/>
+    </linearGradient>
+    <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1A1D20" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#1A1D20" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#1A1D20" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="studioLight" cx="35%" cy="20%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    
+      <linearGradient id="graphite3d" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#2D3136"/>
+        <stop offset="35%" stop-color="#6A717A"/>
+        <stop offset="65%" stop-color="#43484F"/>
+        <stop offset="100%" stop-color="#23262A"/>
+      </linearGradient>
+    
+  </defs>
+  <rect width="480" height="360" fill="url(#studioBg)"/>
+  <rect width="480" height="360" fill="url(#studioLight)"/>
+  <ellipse cx="240" cy="285" rx="165" ry="26" fill="url(#floorShadow)"/>
+  
+      <!-- Vertical Column -->
+      <rect x="262" y="58" width="12" height="215" rx="6" fill="url(#graphite3d)"/>
+      <!-- Overhead Arm & 3D Rain Head -->
+      <path d="M262 62 H175 L165 74 H178 L184 68 H262 Z" fill="url(#graphite3d)"/>
+      <polygon points="120,78 228,74 242,84 134,88" fill="#525860"/>
+      <polygon points="134,88 242,84 242,90 134,94" fill="#2A2E33"/>
+      <!-- Thermostat Mixer Body -->
+      <rect x="218" y="192" width="96" height="24" rx="8" fill="url(#graphite3d)"/>
+      <circle cx="234" cy="204" r="8" fill="#3B4046" stroke="#7A828C" stroke-width="1.5"/>
+      <circle cx="298" cy="204" r="8" fill="#3B4046" stroke="#7A828C" stroke-width="1.5"/>
+      <!-- Hand Shower & Hose -->
+      <path d="M226 216 C220 265 182 268 186 216" stroke="#4F555C" stroke-width="4" fill="none"/>
+      <rect x="180" y="156" width="12" height="62" rx="5" fill="url(#graphite3d)"/>
+      <!-- Water Mist Rays -->
+      <path d="M148 102 V155 M174 102 V168 M200 102 V160 M224 102 V150" stroke="#99B4C7" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="4 6" stroke-linecap="round"/>
+    
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" fill="none">
+  <defs>
+    <linearGradient id="studioBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7F3EB"/>
+      <stop offset="68%" stop-color="#EDE6D8"/>
+      <stop offset="100%" stop-color="#E6E3DC"/>
+    </linearGradient>
+    <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1A1D20" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#1A1D20" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#1A1D20" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="studioLight" cx="35%" cy="20%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    
+      <linearGradient id="brass3d" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#8A692C"/>
+        <stop offset="28%" stop-color="#E5C67E"/>
+        <stop offset="52%" stop-color="#C49D4E"/>
+        <stop offset="85%" stop-color="#8F6D30"/>
+        <stop offset="100%" stop-color="#6E5221"/>
+      </linearGradient>
+      <linearGradient id="brassTop" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#F0D796"/>
+        <stop offset="100%" stop-color="#A6823D"/>
+      </linearGradient>
+    
+  </defs>
+  <rect width="480" height="360" fill="url(#studioBg)"/>
+  <rect width="480" height="360" fill="url(#studioLight)"/>
+  <ellipse cx="240" cy="285" rx="165" ry="26" fill="url(#floorShadow)"/>
+  
+      <!-- Base -->
+      <path d="M218 265 V275 A34 9 0 0 0 286 275 V265 Z" fill="url(#brass3d)"/>
+      <ellipse cx="252" cy="265" rx="34" ry="9" fill="url(#brassTop)"/>
+      <!-- Tall Column -->
+      <path d="M235 84 V265 A17 5 0 0 0 269 265 V84 Z" fill="url(#brass3d)"/>
+      <!-- Spout -->
+      <path d="M238 96 L152 108 C142 110 138 118 138 128 V142 H158 V128 L238 116 Z" fill="url(#brass3d)"/>
+      <ellipse cx="148" cy="142" rx="10" ry="3.5" fill="#705422"/>
+      <!-- Top Cap & Lever -->
+      <path d="M232 70 V84 A20 6 0 0 0 272 84 V70 Z" fill="url(#brass3d)"/>
+      <ellipse cx="252" cy="70" rx="20" ry="6" fill="url(#brassTop)"/>
+      <path d="M262 68 L318 58 C323 57 325 63 319 65 L264 76 Z" fill="url(#brassTop)"/>
+      <line x1="244" y1="90" x2="244" y2="262" stroke="#FFF9E6" stroke-opacity="0.45" stroke-width="2.5" stroke-linecap="round"/>
+    
+</svg>

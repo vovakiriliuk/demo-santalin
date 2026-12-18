@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" fill="none">
+  <defs>
+    <linearGradient id="studioBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EFF3F6"/>
+      <stop offset="68%" stop-color="#E2E8EE"/>
+      <stop offset="100%" stop-color="#E6E3DC"/>
+    </linearGradient>
+    <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1A1D20" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#1A1D20" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#1A1D20" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="studioLight" cx="35%" cy="20%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    
+      <linearGradient id="glass3d" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#DCECF4" stop-opacity="0.8"/>
+        <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.4"/>
+        <stop offset="100%" stop-color="#B8D4E3" stop-opacity="0.7"/>
+      </linearGradient>
+    
+  </defs>
+  <rect width="480" height="360" fill="url(#studioBg)"/>
+  <rect width="480" height="360" fill="url(#studioLight)"/>
+  <ellipse cx="240" cy="285" rx="165" ry="26" fill="url(#floorShadow)"/>
+  
+      <!-- 3D Perspective Walk-in Screen -->
+      <polygon points="145,56 325,74 325,274 145,256" fill="url(#glass3d)" stroke="#232629" stroke-width="6" stroke-linejoin="round"/>
+      <!-- Grid Mullions -->
+      <line x1="235" y1="65" x2="235" y2="265" stroke="#232629" stroke-width="4"/>
+      <line x1="145" y1="156" x2="325" y2="174" stroke="#232629" stroke-width="4"/>
+      <!-- Stabilizer Bar -->
+      <line x1="325" y1="74" x2="375" y2="62" stroke="#2C3034" stroke-width="5" stroke-linecap="round"/>
+      <!-- Glass Reflection -->
+      <polygon points="168,78 205,82 182,235 158,232" fill="#FFFFFF" fill-opacity="0.35"/>
+    
+</svg>

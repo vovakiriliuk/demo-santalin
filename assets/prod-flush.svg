@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" fill="none">
+  <defs>
+    <linearGradient id="studioBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F1F2F4"/>
+      <stop offset="68%" stop-color="#E3E6EA"/>
+      <stop offset="100%" stop-color="#E6E3DC"/>
+    </linearGradient>
+    <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1A1D20" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#1A1D20" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#1A1D20" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="studioLight" cx="35%" cy="20%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    
+      <linearGradient id="plateGrad" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#5B6168"/>
+        <stop offset="50%" stop-color="#3D4247"/>
+        <stop offset="100%" stop-color="#272A2E"/>
+      </linearGradient>
+    
+  </defs>
+  <rect width="480" height="360" fill="url(#studioBg)"/>
+  <rect width="480" height="360" fill="url(#studioLight)"/>
+  <ellipse cx="240" cy="285" rx="165" ry="26" fill="url(#floorShadow)"/>
+  
+      <!-- 3D Extruded Depth -->
+      <rect x="128" y="106" width="232" height="148" rx="10" fill="#1F2225"/>
+      <!-- Main Plate -->
+      <rect x="120" y="98" width="232" height="148" rx="10" fill="url(#plateGrad)" stroke="#6C737B" stroke-width="1.5"/>
+      <!-- Dual Buttons with 3D Bevel -->
+      <rect x="142" y="120" width="112" height="104" rx="6" fill="#4E545B" stroke="#767D85" stroke-width="1.5"/>
+      <rect x="266" y="120" width="64" height="104" rx="6" fill="#4E545B" stroke="#767D85" stroke-width="1.5"/>
+    
+</svg>

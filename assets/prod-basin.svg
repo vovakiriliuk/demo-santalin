@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" fill="none">
+  <defs>
+    <linearGradient id="studioBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F4F6F8"/>
+      <stop offset="68%" stop-color="#E7EBEF"/>
+      <stop offset="100%" stop-color="#E6E3DC"/>
+    </linearGradient>
+    <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1A1D20" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#1A1D20" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#1A1D20" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="studioLight" cx="35%" cy="20%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    
+      <linearGradient id="ceramicOuter" x1="0" y1="0" x2="1" y2="0.4">
+        <stop offset="0%" stop-color="#DCE1E6"/>
+        <stop offset="30%" stop-color="#FFFFFF"/>
+        <stop offset="72%" stop-color="#F1F4F7"/>
+        <stop offset="100%" stop-color="#C9D0D8"/>
+      </linearGradient>
+      <radialGradient id="ceramicInner" cx="45%" cy="40%" r="60%">
+        <stop offset="0%" stop-color="#E1E6EC"/>
+        <stop offset="65%" stop-color="#F7F9FB"/>
+        <stop offset="100%" stop-color="#FFFFFF"/>
+      </radialGradient>
+    
+  </defs>
+  <rect width="480" height="360" fill="url(#studioBg)"/>
+  <rect width="480" height="360" fill="url(#studioLight)"/>
+  <ellipse cx="240" cy="285" rx="165" ry="26" fill="url(#floorShadow)"/>
+  
+      <!-- 3D Ceramic Bowl -->
+      <path d="M105 165 C105 242 155 272 240 272 C325 272 375 242 375 165 Z" fill="url(#ceramicOuter)"/>
+      <ellipse cx="240" cy="165" rx="135" ry="38" fill="#FFFFFF" stroke="#D5DCE3" stroke-width="2"/>
+      <ellipse cx="240" cy="165" rx="122" ry="31" fill="url(#ceramicInner)"/>
+      <!-- Drain -->
+      <ellipse cx="240" cy="176" rx="14" ry="6" fill="#C4CCD4"/>
+      <ellipse cx="240" cy="176" rx="9" ry="3.5" fill="#7B848E"/>
+      <!-- Specular Rim -->
+      <path d="M122 154 C150 135 200 128 250 129" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-opacity="0.85"/>
+    
+</svg>

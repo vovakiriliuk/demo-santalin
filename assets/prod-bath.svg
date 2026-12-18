@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" fill="none">
+  <defs>
+    <linearGradient id="studioBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F4F6F8"/>
+      <stop offset="68%" stop-color="#E7EBEF"/>
+      <stop offset="100%" stop-color="#E6E3DC"/>
+    </linearGradient>
+    <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1A1D20" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#1A1D20" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#1A1D20" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="studioLight" cx="35%" cy="20%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    
+      <linearGradient id="bath3d" x1="0" y1="0" x2="1" y2="0.4">
+        <stop offset="0%" stop-color="#D9DFE6"/>
+        <stop offset="32%" stop-color="#FFFFFF"/>
+        <stop offset="75%" stop-color="#F0F3F6"/>
+        <stop offset="100%" stop-color="#C8D0D9"/>
+      </linearGradient>
+      <radialGradient id="bathInside" cx="48%" cy="45%" r="55%">
+        <stop offset="0%" stop-color="#DCE3EA"/>
+        <stop offset="70%" stop-color="#F4F7FA"/>
+        <stop offset="100%" stop-color="#FFFFFF"/>
+      </radialGradient>
+    
+  </defs>
+  <rect width="480" height="360" fill="url(#studioBg)"/>
+  <rect width="480" height="360" fill="url(#studioLight)"/>
+  <ellipse cx="240" cy="285" rx="165" ry="26" fill="url(#floorShadow)"/>
+  
+      <!-- 3D Freestanding Acrylic Tub -->
+      <path d="M78 148 H402 C402 225 362 268 308 268 H172 C118 268 78 225 78 148 Z" fill="url(#bath3d)"/>
+      <ellipse cx="240" cy="148" rx="162" ry="32" fill="#FFFFFF" stroke="#D1D8E0" stroke-width="2"/>
+      <ellipse cx="240" cy="148" rx="146" ry="24" fill="url(#bathInside)"/>
+      <path d="M106 135 C155 118 250 115 325 120" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/>
+    
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" fill="none">
+  <defs>
+    <linearGradient id="studioBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F3F5F7"/>
+      <stop offset="68%" stop-color="#E6E9ED"/>
+      <stop offset="100%" stop-color="#E6E3DC"/>
+    </linearGradient>
+    <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1A1D20" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#1A1D20" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#1A1D20" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="studioLight" cx="35%" cy="20%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    
+      <linearGradient id="wcBody" x1="0" y1="0" x2="1" y2="0.6">
+        <stop offset="0%" stop-color="#D7DCE2"/>
+        <stop offset="35%" stop-color="#FFFFFF"/>
+        <stop offset="100%" stop-color="#CFD5DC"/>
+      </linearGradient>
+      <linearGradient id="wallGrad" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#DFDCD5"/>
+        <stop offset="100%" stop-color="#ECEAE4"/>
+      </linearGradient>
+    
+  </defs>
+  <rect width="480" height="360" fill="url(#studioBg)"/>
+  <rect width="480" height="360" fill="url(#studioLight)"/>
+  <ellipse cx="240" cy="285" rx="165" ry="26" fill="url(#floorShadow)"/>
+  
+      <!-- 3D Wall Backplate -->
+      <rect x="95" y="65" width="38" height="215" rx="4" fill="url(#wallGrad)"/>
+      <rect x="133" y="65" width="8" height="215" fill="#C8C3B9"/>
+      <!-- Wall-hung Rimless Bowl -->
+      <path d="M141 135 H330 C358 135 370 155 365 182 C356 226 300 248 215 248 C170 248 141 232 141 205 Z" fill="url(#wcBody)"/>
+      <!-- Seat & Lid -->
+      <ellipse cx="255" cy="136" rx="108" ry="20" fill="#F8FAFC" stroke="#D1D7DF" stroke-width="1.5"/>
+      <path d="M150 132 C175 118 320 118 355 132" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+      <!-- Flush Plate on Wall -->
+      <rect x="102" y="88" width="22" height="32" rx="3" fill="#8C939B"/>
+    
+</svg>

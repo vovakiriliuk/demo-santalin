@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" fill="none">
+  <defs>
+    <linearGradient id="studioBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F2EEE8"/>
+      <stop offset="68%" stop-color="#E7E1D7"/>
+      <stop offset="100%" stop-color="#E6E3DC"/>
+    </linearGradient>
+    <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1A1D20" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#1A1D20" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#1A1D20" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="studioLight" cx="35%" cy="20%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    
+  </defs>
+  <rect width="480" height="360" fill="url(#studioBg)"/>
+  <rect width="480" height="360" fill="url(#studioLight)"/>
+  <ellipse cx="240" cy="285" rx="165" ry="26" fill="url(#floorShadow)"/>
+  
+      <rect x="44" y="34" width="392" height="272" rx="10" fill="#FAF8F4" stroke="#D4CDC2" stroke-width="2"/>
+      <circle cx="240" cy="115" r="56" fill="#FFE7A6" fill-opacity="0.75"/>
+      <circle cx="240" cy="115" r="46" fill="#DCE6EC" stroke="#FFFFFF" stroke-width="4"/>
+      <polygon points="110,208 370,208 395,226 85,226" fill="#D6B57C"/>
+      <path d="M180 180 C180 202 204 210 240 210 C276 210 300 202 300 180 Z" fill="#FFFFFF" stroke="#CBD2D9" stroke-width="2"/>
+      <rect x="315" y="142" width="10" height="66" rx="4" fill="#C49D4E"/>
+    
+</svg>
